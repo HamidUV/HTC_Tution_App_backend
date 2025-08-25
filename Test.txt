@@ -1,0 +1,31 @@
+
+export const showHtml = (req,res) =>{
+    res.sendFile()
+}
+
+
+
+1.Controller Function 
+2.Route
+
+user.controller.js
+userController.js - Camel case
+
+Routes -> user.route.js 
+
+         import {Router} from 'express';
+         import {showHtml} from './Controllers/user.controller.js';
+         const router = Router();
+
+         router.get('/',showHtml);
+
+         export default router;
+
+
+
+------------------------------------------------------------
+         Main file - 
+
+            
+         app.use('/user',router);
+
